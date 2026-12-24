@@ -6,8 +6,8 @@
   <meta name="description" content="Mesto — фотогалерея. Лабораторная №4, вариант 1: статистика карточки.">
   <title>Mesto — вариант 1</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-D2Jve9sd.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-XmdjZTyp.css">
+  <script type="module" crossorigin src="./assets/index-DQ7klQcn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B9npL-u4.css">
 </head>
 <body class="page">
 <div class="page__content">
@@ -78,6 +78,23 @@
       <dl class="card-info__definitions"></dl>
       <h3 class="card-info__subtitle">Лайкнули:</h3>
       <ul class="card-info__users"></ul>
+    </div>
+  </div>
+  <div class="popup popup_type_connection" role="dialog" aria-modal="true" aria-labelledby="connection-title" aria-hidden="true">
+    <div class="popup__content">
+      <button type="button" class="popup__close" aria-label="Закрыть"></button>
+      <h2 class="popup__title" id="connection-title">Подключить Практикум</h2>
+      <form class="connection-form">
+        <p>Токен хранится в памяти вкладки до перезагрузки и отправляется в API Практикума.</p>
+        <label class="field">Идентификатор группы
+          <input class="popup__input" name="group" required pattern="[a-zA-Z0-9_-]+" autocomplete="off" placeholder="apf-cohort-203">
+        </label>
+        <label class="field">Личный токен
+          <input class="popup__input" name="token" type="password" required autocomplete="off">
+        </label>
+        <p class="form-error" role="alert"></p>
+        <button type="submit" class="button popup__button">Подключить</button>
+      </form>
     </div>
   </div>
   <div class="popup popup_type_image" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
